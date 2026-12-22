@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#14212b">
+  <title>Политика конфиденциальности Нонограмм</title>
+  <meta name="description" content="Политика конфиденциальности приложения «Нонограмм» («Нанограмм — японские кроссворды», ru.nanogram.game): данные на устройстве, реклама Yandex Mobile Ads и права пользователя.">
+  <link rel="canonical" href="https://oykumen.github.io/policy-nonogramm/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Политика конфиденциальности Нонограмм">
+  <meta property="og:description" content="Какие данные остаются на устройстве, как работает реклама и как связаться с разработчиком.">
+  <meta property="og:url" content="https://oykumen.github.io/policy-nonogramm/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='12' fill='%2314212b'/%3E%3Cg fill='%2383e1cf'%3E%3Crect x='8' y='8' width='7' height='7' rx='1.6'/%3E%3Crect x='19' y='8' width='7' height='7' rx='1.6'/%3E%3Crect x='8' y='19' width='7' height='7' rx='1.6'/%3E%3Crect x='19' y='19' width='7' height='7' rx='1.6'/%3E%3Crect x='19' y='30' width='7' height='7' rx='1.6'/%3E%3Crect x='30' y='30' width='7' height='7' rx='1.6'/%3E%3C/g%3E%3Crect x='30' y='8' width='7' height='7' rx='1.6' fill='%23f0a583'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #f4f1e9;
+      --surface: #fffdf8;
+      --ink: #14212b;
+      --muted: #52616b;
+      --line: #ddd9ce;
+      --accent: #0b766d;
+      --accent-dark: #075b54;
+      --accent-soft: #dff3ed;
+      --warm: #b95438;
+      --warm-soft: #fff1e7;
+      --mint: #83e1cf;
+      --radius: 24px;
+      --shadow: 0 14px 40px rgba(20, 33, 43, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 24px;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(900px 480px at 88% -8%, rgba(131, 225, 207, 0.30), transparent 65%),
+        radial-gradient(700px 420px at -12% 10%, rgba(240, 165, 131, 0.17), transparent 65%),
+        var(--bg);
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: var(--accent-dark);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+    }
+
+    a:hover { color: var(--accent); }
+
+    a:focus-visible {
+      outline: 3px solid var(--warm);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -80px;
+      z-index: 10;
+      padding: 10px 16px;
+      color: #fff;
+      background: var(--accent-dark);
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .skip-link:focus { top: 16px; }
+
+    .container {
+      width: min(1140px, 100%);
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 28px;
+      padding-bottom: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--ink);
+      font-weight: 750;
+      font-size: 1.04rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      flex: none;
+      display: block;
+      filter: drop-shadow(0 4px 8px rgba(20, 33, 43, 0.18));
+    }
+
+    .doc-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 13px;
+      border: 1px solid rgba(11, 118, 109, 0.20);
+      border-radius: 999px;
+      background: rgba(255, 253, 248, 0.72);
+      color: var(--accent-dark);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .doc-tag::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 2px;
+      background: var(--accent);
+      transform: rotate(45deg);
+    }
+
+    .hero { padding-top: 52px; padding-bottom: 46px; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 22px;
+      color: var(--accent-dark);
+      font-size: 0.83rem;
+      font-weight: 750;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 32px;
+      height: 2px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    h1 {
+      max-width: 920px;
+      margin: 0;
+      font-size: clamp(2.6rem, 6.2vw, 5rem);
+      line-height: 1.02;
+      letter-spacing: -0.05em;
+      font-weight: 780;
+      text-wrap: balance;
+    }
+
+    h1 .brand-word {
+      display: block;
+      color: var(--accent);
+    }
+
+    .hero-lead {
+      max-width: 680px;
+      margin: 26px 0 0;
+      color: var(--muted);
+      font-size: clamp(1.08rem, 1.7vw, 1.28rem);
+      line-height: 1.58;
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr);
+      gap: 14px;
+      max-width: 840px;
+      margin-top: 36px;
+    }
+
+    .meta-item {
+      padding: 17px 20px;
+      border: 1px solid rgba(221, 217, 206, 0.9);
+      border-radius: 16px;
+      background: rgba(255, 253, 248, 0.72);
+      backdrop-filter: blur(6px);
+    }
+
+    .meta-label {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--muted);
+      font-size: 0.71rem;
+      font-weight: 750;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .meta-value { font-weight: 650; line-height: 1.45; }
+
+    .meta-value small {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 0.86rem;
+      font-weight: 450;
+    }
+
+    code {
+      padding: 0.12em 0.42em;
+      border: 1px solid rgba(11, 118, 109, 0.15);
+      border-radius: 6px;
+      background: rgba(223, 243, 237, 0.72);
+      color: var(--accent-dark);
+      font-family: "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+      font-size: 0.86em;
+      overflow-wrap: anywhere;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 245px minmax(0, 1fr);
+      align-items: start;
+      gap: 28px;
+      padding-bottom: 36px;
+    }
+
+    .toc {
+      position: sticky;
+      top: 24px;
+      padding: 22px 16px 16px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: rgba(255, 253, 248, 0.78);
+      backdrop-filter: blur(8px);
+    }
+
+    .toc-title {
+      margin: 0 10px 10px;
+      color: var(--muted);
+      font-size: 0.71rem;
+      font-weight: 750;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+
+    .toc-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .toc-nav a {
+      display: block;
+      padding: 8px 10px;
+      border-radius: 9px;
+      color: #364752;
+      font-size: 0.91rem;
+      font-weight: 520;
+      line-height: 1.42;
+      text-decoration: none;
+      transition: background-color 140ms ease, color 140ms ease;
+    }
+
+    .toc-nav a:hover {
+      color: var(--accent-dark);
+      background: var(--accent-soft);
+    }
+
+    .content {
+      display: grid;
+      gap: 20px;
+      min-width: 0;
+    }
+
+    .card {
+      padding: clamp(25px, 4vw, 43px);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 19px;
+    }
+
+    .section-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 34px;
+      padding: 0 8px;
+      border-radius: 9px;
+      color: var(--accent-dark);
+      background: var(--accent-soft);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.48rem, 2.7vw, 1.93rem);
+      font-weight: 740;
+      line-height: 1.25;
+      letter-spacing: -0.028em;
+      text-wrap: balance;
+    }
+
+    h3 {
+      margin: 28px 0 10px;
+      font-size: 1.02rem;
+      font-weight: 720;
+      line-height: 1.4;
+      letter-spacing: -0.008em;
+    }
+
+    p { margin: 0 0 16px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      margin: 0 0 18px;
+      padding-left: 1.25em;
+    }
+
+    li { padding-left: 0.25em; margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+    li::marker { color: var(--accent); }
+
+    .summary {
+      position: relative;
+      overflow: hidden;
+      border-color: var(--ink);
+      color: #f7fbfa;
+      background:
+        radial-gradient(470px 240px at 100% 0%, rgba(131, 225, 207, 0.16), transparent 72%),
+        var(--ink);
+      box-shadow: 0 22px 50px rgba(20, 33, 43, 0.16);
+    }
+
+    .summary::after {
+      content: "";
+      position: absolute;
+      right: -18px;
+      bottom: -20px;
+      width: 110px;
+      height: 110px;
+      opacity: 0.16;
+      background-image: linear-gradient(#83e1cf 2px, transparent 2px), linear-gradient(90deg, #83e1cf 2px, transparent 2px);
+      background-size: 22px 22px;
+      transform: rotate(8deg);
+      pointer-events: none;
+    }
+
+    .summary .section-number {
+      color: #83e1cf;
+      background: rgba(131, 225, 207, 0.12);
+    }
+
+    .summary h2 { color: #fff; }
+
+    .summary-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      position: relative;
+      z-index: 1;
+    }
+
+    .summary-list li {
+      position: relative;
+      margin: 0;
+      padding: 16px 17px 16px 42px;
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.055);
+      color: #e8efef;
+      font-size: 0.96rem;
+      line-height: 1.58;
+    }
+
+    .summary-list li::before {
+      content: "";
+      position: absolute;
+      left: 17px;
+      top: 22px;
+      width: 9px;
+      height: 9px;
+      border: 2px solid var(--mint);
+      border-radius: 3px;
+      box-shadow: inset 0 0 0 1.5px var(--ink);
+      background: var(--mint);
+    }
+
+    .summary-list strong { color: #fff; font-weight: 680; }
+
+    .callout {
+      margin-top: 20px;
+      padding: 16px 18px;
+      border-left: 4px solid var(--accent);
+      border-radius: 0 14px 14px 0;
+      background: #edf8f4;
+      color: #23443f;
+      line-height: 1.62;
+    }
+
+    .callout.warm {
+      border-left-color: #d77958;
+      background: var(--warm-soft);
+      color: #5d3a2e;
+    }
+
+    .callout strong { font-weight: 700; }
+
+    .contact-inline { white-space: nowrap; }
+
+    .site-footer {
+      padding-top: 30px;
+      padding-bottom: 46px;
+      border-top: 1px solid rgba(20, 33, 43, 0.12);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-label {
+      margin: 0 0 5px;
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-weight: 650;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .footer-email {
+      color: var(--ink);
+      font-size: clamp(1.08rem, 2.4vw, 1.42rem);
+      font-weight: 720;
+      letter-spacing: -0.015em;
+      text-decoration-color: var(--accent);
+    }
+
+    .footer-note {
+      max-width: 360px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 1.55;
+    }
+
+    @media (max-width: 860px) {
+      .layout { grid-template-columns: 1fr; }
+      .toc { position: static; padding: 19px; }
+      .toc-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px 8px; }
+    }
+
+    @media (max-width: 620px) {
+      body { font-size: 16px; }
+      .container { padding: 0 18px; }
+      .topbar { padding-top: 20px; }
+      .doc-tag { display: none; }
+      .hero { padding-top: 38px; padding-bottom: 34px; }
+      h1 { font-size: clamp(2.35rem, 13vw, 3.4rem); }
+      .meta { grid-template-columns: 1fr; }
+      .meta-item { padding: 14px 16px; }
+      .summary-list { grid-template-columns: 1fr; }
+      .toc-nav { grid-template-columns: 1fr; }
+      .card { border-radius: 20px; }
+      .section-head { align-items: flex-start; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+
+    @media print {
+      body { color: #000; background: #fff; font-size: 11pt; }
+      .container { width: 100%; max-width: none; padding: 0; }
+      .topbar, .toc, .skip-link, .eyebrow { display: none; }
+      .hero { padding: 0 0 20px; }
+      h1 { font-size: 26pt; }
+      h1 .brand-word { color: #000; display: inline; }
+      .hero-lead { color: #333; margin-top: 12px; font-size: 12pt; }
+      .meta { grid-template-columns: 1fr 1fr; margin-top: 16px; }
+      .meta-item { padding: 8px 10px; background: transparent; }
+      .layout { display: block; }
+      .content { display: block; }
+      .card, .summary {
+        margin-bottom: 14px;
+        padding: 16px;
+        color: #000;
+        background: #fff;
+        border: 1px solid #bbb;
+        box-shadow: none;
+        border-radius: 8px;
+        break-inside: avoid-page;
+      }
+      .summary::after { display: none; }
+      .summary h2, .summary-list strong { color: #000; }
+      .summary-list { grid-template-columns: 1fr 1fr; }
+      .summary-list li { color: #222; background: transparent; border-color: #ccc; }
+      .summary-list li::before { background: #555; border-color: #555; box-shadow: none; }
+      .callout { background: #f4f4f4; color: #222; }
+      .site-footer { padding: 16px 0 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="container">
+    <div class="topbar">
+      <div class="brand" aria-label="Нонограмм">
+        <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+          <rect width="44" height="44" rx="12" fill="#14212b"/>
+          <g fill="#83e1cf">
+            <rect x="8" y="8" width="7" height="7" rx="1.6"/>
+            <rect x="19" y="8" width="7" height="7" rx="1.6"/>
+            <rect x="8" y="19" width="7" height="7" rx="1.6"/>
+            <rect x="19" y="19" width="7" height="7" rx="1.6"/>
+            <rect x="19" y="30" width="7" height="7" rx="1.6"/>
+            <rect x="30" y="30" width="7" height="7" rx="1.6"/>
+          </g>
+          <rect x="30" y="8" width="7" height="7" rx="1.6" fill="#f0a583"/>
+        </svg>
+        <span>Нонограмм</span>
+      </div>
+      <span class="doc-tag">Политика конфиденциальности</span>
+    </div>
+
+    <div class="hero">
+      <p class="eyebrow">Правовая информация</p>
+      <h1>Политика конфиденциальности <span class="brand-word">Нонограмм</span></h1>
+      <p class="hero-lead">Понятно о том, какие данные остаются на вашем устройстве, как работает реклама и как связаться с разработчиком.</p>
+
+      <div class="meta">
+        <div class="meta-item">
+          <span class="meta-label">Дата вступления в силу</span>
+          <span class="meta-value">23 декабря 2026 г.</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Приложение</span>
+          <span class="meta-value">«Нанограмм — японские кроссворды»<small>Пакет <code>ru.nanogram.game</code> · Android 7.0+</small></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <div class="layout">
+      <aside class="toc" aria-label="Содержание страницы">
+        <p class="toc-title">На этой странице</p>
+        <nav class="toc-nav">
+          <a href="#summary">Кратко</a>
+          <a href="#device-data">Данные на устройстве</a>
+          <a href="#ads">Реклама и сторонние сервисы</a>
+          <a href="#rights">Правовые основания и ваши права</a>
+          <a href="#children">Дети</a>
+          <a href="#changes">Изменения и вопросы</a>
+        </nav>
+      </aside>
+
+      <div class="content">
+        <section class="card summary" id="summary" aria-labelledby="summary-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">01</span>
+            <h2 id="summary-title">Кратко</h2>
+          </div>
+          <ul class="summary-list">
+            <li><strong>Без регистрации.</strong> Игра не требует аккаунта, номера телефона или адреса электронной почты.</li>
+            <li><strong>Прогресс — на устройстве.</strong> Пройденные уровни, жизни, настройки, история быстрых игр и суммарное время игры хранятся только на вашем устройстве.</li>
+            <li><strong>Реклама Яндекса.</strong> В приложении показывается реклама через Yandex Mobile Ads SDK. SDK может обрабатывать технические данные и идентификаторы устройства для подбора, показа и учёта рекламы.</li>
+            <li><strong>Данные не продаются.</strong> Разработчик не продаёт персональные данные и не получает доступ к содержимому вашего устройства.</li>
+          </ul>
+        </section>
+
+        <section class="card" id="device-data" aria-labelledby="device-data-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">02</span>
+            <h2 id="device-data-title">Какие данные хранятся на устройстве</h2>
+          </div>
+          <p>Приложение хранит в локальном хранилище Android:</p>
+          <ul>
+            <li>пройденные уровни, лучшее время и количество ошибок, черновики незаконченных уровней;</li>
+            <li>количество общих жизней и время следующего восстановления;</li>
+            <li>выбранные настройки, историю показанных быстрых головоломок;</li>
+            <li>суммарное игровое время для 20-минутного периода без межстраничной рекламы и время последнего показа рекламы;</li>
+            <li>факт просмотра вступительных правил.</li>
+          </ul>
+          <div class="callout"><strong>Эти данные не передаются разработчику</strong> и удаляются вместе с данными приложения, например при удалении приложения или через «Очистить данные» в настройках Android.</div>
+        </section>
+
+        <section class="card" id="ads" aria-labelledby="ads-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">03</span>
+            <h2 id="ads-title">Реклама и сторонние сервисы</h2>
+          </div>
+          <p>Для показа объявлений используется <strong>Yandex Mobile Ads SDK</strong> (включая встроенный компонент AppMetrica). Рекламные блоки принадлежат Яндексу; рекламные сети, подключённые к SDK, определяются Яндексом.</p>
+
+          <h3>Какие данные может обрабатывать рекламный SDK</h3>
+          <p>В рамках работы рекламного SDK Яндекс может обрабатывать:</p>
+          <ul>
+            <li>рекламные идентификаторы устройства (в том числе рекламный ID Android, <code>AD_ID</code>), IP-адрес, сетевые и технические параметры устройства, версию ОС и приложения, язык и регион;</li>
+            <li>сведения о показах, просмотрах, кликах и взаимодействии с рекламой, диагностические и антифрод-данные;</li>
+            <li>приблизительные данные о местоположении, если оно определяется по IP или передаётся рекламной сетью в объёме, предусмотренном её политикой.</li>
+          </ul>
+
+          <h3>Цели обработки</h3>
+          <p>Показ рекламы, подбор рекламных объявлений, ограничение частоты показов, учёт показов и начисление вознаграждений, аналитика и защита от мошенничества. Обработка осуществляется Яндексом по его правилам конфиденциальности: <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener noreferrer">Политика конфиденциальности Яндекса</a> и условия использования сервисов Яндекса. Яндекс может обрабатывать данные в странах, где расположены его инфраструктура и инфраструктура рекламных партнёров; актуальный перечень и условия определяются политиками Яндекса.</p>
+
+          <h3>Разрешения приложения</h3>
+          <ul>
+            <li><code>INTERNET</code> и <code>ACCESS_NETWORK_STATE</code> — загрузка рекламы и проверка сети;</li>
+            <li><code>com.google.android.gms.permission.AD_ID</code> — рекламный идентификатор для рекламного SDK.</li>
+          </ul>
+
+          <div class="callout warm">Если рекламный SDK не загрузился (нет интернета или реклама недоступна), награда за рекламу не начисляется; приложение продолжает работать локально. Пользователь может отключить персонализацию рекламы и сбросить рекламный идентификатор в настройках Android (раздел «Конфиденциальность» / «Реклама»); доступность зависит от версии ОС и устройства.</div>
+        </section>
+
+        <section class="card" id="rights" aria-labelledby="rights-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">04</span>
+            <h2 id="rights-title">Правовые основания и ваши права</h2>
+          </div>
+          <p>Обработка данных для показа рекламы осуществляется на основании согласия/законного интереса в объёме, предусмотренном политикой Яндекса и применимым законодательством. Вы можете:</p>
+          <ul>
+            <li>запросить информацию об обработке данных, которую осуществляет разработчик, по адресу <a class="contact-inline" href="mailto:haykgev22@yandex.ru">haykgev22@yandex.ru</a>;</li>
+            <li>отозвать согласие на получение рекламы, отключив передачу рекламного идентификатора или удалив приложение (в этом случае реклама и связанные награды недоступны);</li>
+            <li>обратиться с жалобой в уполномоченный орган по защите прав субъектов персональных данных.</li>
+          </ul>
+          <div class="callout">Поскольку разработчик не собирает персональные данные через сервер приложения и не имеет к ним доступа, запросы, относящиеся к обработке данных Яндексом, следует направлять также в Яндекс через его официальные каналы.</div>
+        </section>
+
+        <section class="card" id="children" aria-labelledby="children-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">05</span>
+            <h2 id="children-title">Дети</h2>
+          </div>
+          <p>Приложение не адресовано детям младше 13 лет и не запрашивает персональные данные детей. Реклама в приложении не предназначена для показа детям; возрастная маркировка при публикации должна соответствовать требованиям RuStore и рекламных партнёров. Если вы считаете, что ребёнок предоставил данные через рекламный SDK, свяжитесь с нами и Яндексом.</p>
+        </section>
+
+        <section class="card" id="changes" aria-labelledby="changes-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">06</span>
+            <h2 id="changes-title">Изменения и вопросы</h2>
+          </div>
+          <p>Мы можем обновлять эту политику при изменении состава приложения, рекламных партнёров или законодательства. Актуальная редакция всегда находится по адресу публикации этой страницы; дата вступления в силу указана вверху.</p>
+          <p><strong>Контакт для жалоб и предложений:</strong> <a class="contact-inline" href="mailto:haykgev22@yandex.ru">haykgev22@yandex.ru</a>.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container">
+    <div class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-label">Вопросы о конфиденциальности</p>
+          <a class="footer-email" href="mailto:haykgev22@yandex.ru">haykgev22@yandex.ru</a>
+        </div>
+        <p class="footer-note">Актуальная редакция политики конфиденциальности приложения «Нанограмм — японские кроссворды».<br>Дата вступления в силу: 23 декабря 2026 г.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
